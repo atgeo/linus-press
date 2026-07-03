@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "8d07ba3ec3eec01d00266b1820673706",
+    "content-hash": "558d01dc45b616a57b0cb2d0e90e4eb9",
     "packages": [
         {
             "name": "composer/installers",
@@ -1042,30 +1042,30 @@
             "time": "2025-12-27T19:49:13+00:00"
         },
         {
-            "name": "wp-theme/twentytwentyfive",
-            "version": "1.5",
+            "name": "wp-theme/colormag",
+            "version": "4.2.0",
             "source": {
                 "type": "svn",
-                "url": "https://themes.svn.wordpress.org/twentytwentyfive/",
-                "reference": "1.5"
+                "url": "https://themes.svn.wordpress.org/colormag/",
+                "reference": "4.2.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/theme/twentytwentyfive.1.5.zip"
+                "url": "https://downloads.wordpress.org/theme/colormag.4.2.0.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
             },
             "type": "wordpress-theme",
             "notification-url": "https://wp-packages.org/downloads",
-            "description": "Twenty Twenty-Five emphasizes simplicity and adaptability. It offers flexible design options, supported by a variety of patterns for different page types, such as services and landing pages, making it ideal for building personal blogs, professional portfolios, online magazines, or business websites. Its templates cater to various blog styles, from text-focused to image-heavy layouts. Additionally, it supports international typography and diverse color palettes, ensuring accessibility and customization for users worldwide.",
-            "homepage": "https://wordpress.org/themes/twentytwentyfive/",
+            "description": "ColorMag is always the best choice when it comes to magazine, news, and blog WordPress themes. You can create elegant and modern websites for news portals, online magazines, and publishing sites. With ColorMag’s 8 and counting free starter demos for health, food, entertainment, sports, and fashion industries, building a magazine style website is super easy. Best of all, the ColorMag WordPress theme offers multiple ad spaces in its layout. So, you can monetize your website by displaying ads in these slots without any fuss. And if you plan to sell products and services online, you can rely on the theme’s compatibility with WooCommerce. Some of its key features are:  >> SEO Optimized >> Translation & RTL Ready >> Cross-browser Compatible >> Custom Widgets >> Responsive Design >> Sticky Menu. So, download the free ColorMag theme and create professional magazine websites quickly. You can get free support for ColorMag at https://themegrill.com/contact/ and check our demos at https://themegrilldemos.com/colormag/",
+            "homepage": "https://wordpress.org/themes/colormag/",
             "support": {
-                "changelog": "https://wordpress.org/themes/twentytwentyfive/#developers",
-                "issues": "https://wordpress.org/support/theme/twentytwentyfive",
-                "source": "https://themes.svn.wordpress.org/twentytwentyfive"
+                "changelog": "https://wordpress.org/themes/colormag/#developers",
+                "issues": "https://wordpress.org/support/theme/colormag",
+                "source": "https://themes.svn.wordpress.org/colormag"
             },
-            "time": "2026-05-20T21:56:34+00:00"
+            "time": "2026-06-09T11:51:53+00:00"
         }
     ],
     "packages-dev": [
